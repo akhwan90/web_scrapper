@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Petunjuk Penggunaan Scraper</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            color: #333;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        .code-block {
+            background: #f4f4f4;
+            padding: 10px;
+            border-left: 5px solid #28a745;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f9fa;
+        }
+
+        .tip {
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ffeeba;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Cara Menggunakan Scraper</h2>
+    <ol>
+        <li>Buka website marketplace (Tokopedia/Shopee).</li>
+        <li>Scroll halaman sampai semua produk muncul (Lazy Load).</li>
+        <li>Klik icon extension dan pilih <b>Preset</b> yang sesuai.</li>
+        <li>Klik <b>Mulai Scraping</b>.</li>
+    </ol>
+
+    <h2>Panduan Selector</h2>
+    <div class="tip">Isikan selector berikut pada kolom konfigurasi:</div>
+    <table>
+        <tr>
+            <th>Target</th>
+            <th>Selector (Contoh)</th>
+        </tr>
+        <tr>
+            <td>Judul Produk</td>
+            <td><code>.line-clamp-2</code> atau <code>h3.font-bold</code></td>
+        </tr>
+        <tr>
+            <td>Harga</td>
+            <td><code>.text-base\/5</code> (Gunakan backslash untuk karakter khusus)</td>
+        </tr>
+    </table>
+
+    <div style="margin-top: 30px;">
+        <button onclick="window.close()">Tutup Panduan</button>
+    </div>
+</body>
+
+</html>
